@@ -1,9 +1,10 @@
-# AIOMetadata backdrops
+# aiometaposters
 
-Background URL Pattern (replace YOUR_USERNAME):
+Background URL Pattern:
 
-    https://raw.githubusercontent.com/YOUR_USERNAME/aiometadata-backdrops/main/backdrops/{type}/{tmdb_id}.jpg
+    https://raw.githubusercontent.com/eeeljo2/aiometaposters/main/backdrops/{type}/{tmdb_id}.jpg
 
 | Title | Type | Files |
 | --- | --- | --- |
 | Dragon Ball Z | series | 12971.jpg |
+| Gangland (2007) | series | 6947.jpg |
