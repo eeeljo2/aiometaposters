@@ -1,9 +1,5 @@
 # aiometaposters
 
-Background URL Pattern:
-
-    https://raw.githubusercontent.com/eeeljo2/aiometaposters/main/backdrops/{type}/{tmdb_id}.jpg
-
 | Title | Type | Files |
 | --- | --- | --- |
 | Dragon Ball Z | series | 12971.jpg |
