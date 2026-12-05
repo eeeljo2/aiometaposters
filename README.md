@@ -8,3 +8,4 @@ Background URL Pattern:
 | --- | --- | --- |
 | Dragon Ball Z | series | 12971.jpg |
 | Gangland (2007) | series | 6947.jpg |
+| The Dark Knight Rises (2012) | movie | 49026.jpg |
