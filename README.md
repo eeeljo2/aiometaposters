@@ -11,3 +11,4 @@ Background URL Pattern:
 | The Dark Knight Rises (2012) | movie | 49026.jpg |
 | The Dark Knight (2008) | movie | 155.jpg |
 | Jujutsu Kaisen (2020) | series | 95479.jpg |
+| The Lord of the Rings: The Fellowship of the Ring (2001) | movie | 120.jpg |
